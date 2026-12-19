@@ -1,4 +1,4 @@
-# Same Topic, Different Newsroom: cross-portal evaluation of Arabic news classifiers
+Same Topic, Different Newsroom: cross-portal evaluation of Arabic news classifiers
 
 This repository contains the code, data manifests and results for the article
 
