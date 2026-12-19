@@ -1,0 +1,18 @@
+{
+  "release": "SANAD v2, Mendeley Data, doi:10.17632/57zpx667y9.2 (full corpus, not SANAD_SUBSET)",
+  "n_articles": 180399,
+  "n_excluded": 753,
+  "excluded_by_reason": {
+    "dup_within_portal_same_label": 463,
+    "dup_cross_portal_same_label": 96,
+    "short_lt_50_chars": 76,
+    "dup_within_portal_conflicting_labels": 64,
+    "empty": 52,
+    "dup_cross_portal_conflicting_labels": 2
+  },
+  "cross_portal_exact_dup_groups": 49,
+  "near_dup_threshold": 0.7,
+  "shingle": 5,
+  "num_perm": 128,
+  "seconds": 306
+}

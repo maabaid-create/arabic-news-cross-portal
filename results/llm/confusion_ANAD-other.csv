@@ -1,0 +1,7 @@
+row_0,Culture,Finance,Medical,Politics,Sports,Tech
+Culture,86,1,0,9,0,4
+Finance,1,63,1,25,0,10
+Medical,2,0,95,3,0,0
+Politics,1,0,3,96,0,0
+Sports,0,0,0,2,98,0
+Tech,0,2,1,3,0,94

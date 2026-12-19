@@ -1,0 +1,14 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.16.3",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "tokenizers": "0.23.3",
+  "datasketch": "2.0.0",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+}

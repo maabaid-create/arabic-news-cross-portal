@@ -1,0 +1,5 @@
+model,in_source,sanad_cross,anad_other,alarabiya2021_from_AlArabiya,alarabiya2021_from_other_portals,drop_to_anad_other
+AraBERT v0.2,97.86,85.31,88.04,94.27,83.62,9.82
+AraModernBERT,97.07,86.48,88.41,93.67,86.49,8.66
+MARBERTv2,97.09,87.02,88.32,93.27,86.64,8.77
+TF-IDF + SVM,96.82,84.13,85.15,93.78,81.84,11.67

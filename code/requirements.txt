@@ -1,0 +1,13 @@
+# exact versions are recorded at run time in xp_out/env/requirements-lock.txt
+torch>=2.4
+transformers>=4.48     # >=4.48 needed for ModernBERT (AraModernBERT)
+tokenizers
+huggingface_hub
+scikit-learn>=1.4
+scipy
+numpy
+pandas>=2.0
+pyarrow
+datasketch>=1.6
+statsmodels>=0.14
+matplotlib

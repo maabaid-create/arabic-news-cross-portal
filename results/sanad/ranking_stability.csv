@@ -1,0 +1,7 @@
+direction,replicates,best_AraBERT v0.2,best_AraModernBERT,best_MARBERTv2,best_TF-IDF + SVM
+Akhbarona->AlArabiya,6,1,1,4,0
+Akhbarona->AlKhaleej,6,5,0,1,0
+AlArabiya->Akhbarona,6,6,0,0,0
+AlArabiya->AlKhaleej,6,0,3,3,0
+AlKhaleej->Akhbarona,6,0,3,3,0
+AlKhaleej->AlArabiya,6,0,2,4,0

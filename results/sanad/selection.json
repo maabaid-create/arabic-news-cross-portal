@@ -1,0 +1,70 @@
+{
+  "arabert": {
+    "AlKhaleej": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9891745628290431,
+      "run_id": "arabert__AlKhaleej__d0__s42__none__L256__lr1e-05"
+    },
+    "AlArabiya": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9866802411376346,
+      "run_id": "arabert__AlArabiya__d0__s42__none__L256__lr1e-05"
+    },
+    "Akhbarona": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9549460353486957,
+      "run_id": "arabert__Akhbarona__d0__s42__none__L256__lr1e-05"
+    }
+  },
+  "marbert": {
+    "AlKhaleej": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9858499063516234,
+      "run_id": "marbert__AlKhaleej__d0__s42__none__L256__lr1e-05"
+    },
+    "AlArabiya": {
+      "value": 2e-05,
+      "val_macro_f1": 0.9816658646098716,
+      "run_id": "marbert__AlArabiya__d0__s42__none__L256__lr2e-05"
+    },
+    "Akhbarona": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9524285152770479,
+      "run_id": "marbert__Akhbarona__d0__s42__none__L256__lr1e-05"
+    }
+  },
+  "aramodernbert": {
+    "AlKhaleej": {
+      "value": 5e-05,
+      "val_macro_f1": 0.9875161982221473,
+      "run_id": "aramodernbert__AlKhaleej__d0__s42__none__L256__lr5e-05"
+    },
+    "AlArabiya": {
+      "value": 1e-05,
+      "val_macro_f1": 0.9816843033305771,
+      "run_id": "aramodernbert__AlArabiya__d0__s42__none__L256__lr1e-05"
+    },
+    "Akhbarona": {
+      "value": 5e-05,
+      "val_macro_f1": 0.949139171597131,
+      "run_id": "aramodernbert__Akhbarona__d0__s42__none__L256__lr5e-05"
+    }
+  },
+  "svm": {
+    "AlKhaleej": {
+      "value": 3.0,
+      "val_macro_f1": 0.9817146656805512,
+      "run_id": "svm__AlKhaleej__d0__s42__none__full__C3"
+    },
+    "AlArabiya": {
+      "value": 0.3,
+      "val_macro_f1": 0.9774654480761839,
+      "run_id": "svm__AlArabiya__d0__s42__none__full__C0.3"
+    },
+    "Akhbarona": {
+      "value": 10.0,
+      "val_macro_f1": 0.9490545411680077,
+      "run_id": "svm__Akhbarona__d0__s42__none__full__C10"
+    }
+  }
+}

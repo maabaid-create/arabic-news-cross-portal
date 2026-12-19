@@ -1,0 +1,7 @@
+model_a,model_b,n,mean_delta,t_p,same_sign,p_holm
+arabert,aramodernbert,6,-0.37,0.635,3,1.0
+arabert,marbert,6,-0.2774,0.8279,4,1.0
+arabert,svm,6,2.8902,0.0114,6,0.0568
+aramodernbert,marbert,6,0.0926,0.8937,5,1.0
+aramodernbert,svm,6,3.2602,0.0044,6,0.0265
+marbert,svm,6,3.1676,0.0129,6,0.0568

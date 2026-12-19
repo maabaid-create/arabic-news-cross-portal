@@ -1,0 +1,26 @@
+set,pair,n
+ANAD-other,Finance -> Politics,25
+ANAD-other,Finance -> Tech,10
+ANAD-other,Culture -> Politics,9
+ANAD-other,Culture -> Tech,4
+ANAD-other,Medical -> Politics,3
+Akhbarona,Finance -> Politics,48
+Akhbarona,Culture -> Politics,14
+Akhbarona,Tech -> Politics,4
+Akhbarona,Culture -> Sports,3
+Akhbarona,Finance -> Medical,3
+AlArabiya,Finance -> Politics,19
+AlArabiya,Finance -> Tech,7
+AlArabiya,Culture -> Politics,3
+AlArabiya,Tech -> Medical,3
+AlArabiya,Medical -> Politics,2
+AlArabiya-2021,Finance -> Politics,34
+AlArabiya-2021,Culture -> Politics,9
+AlArabiya-2021,Culture -> Medical,5
+AlArabiya-2021,Finance -> Medical,5
+AlArabiya-2021,Politics -> Medical,4
+AlKhaleej,Tech -> Finance,7
+AlKhaleej,Culture -> Politics,6
+AlKhaleej,Tech -> Politics,6
+AlKhaleej,Medical -> Politics,2
+AlKhaleej,Medical -> Tech,1

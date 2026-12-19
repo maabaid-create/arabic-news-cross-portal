@@ -1,0 +1,5 @@
+model,in_source_mean_over_3_portals,in_source_portal_means_min,in_source_portal_means_max,max_in_source_sd_all,cross_mean_over_6_directions,cross_direction_means_min,cross_direction_means_max,drop_model_level_points,retention_pct
+AraBERT v0.2,97.48,95.02,99.07,0.67,84.2,67.03,92.3,13.28,86.37
+AraModernBERT,97.07,94.44,99.06,0.43,86.0,71.28,95.07,11.07,88.6
+MARBERTv2,96.99,94.3,98.96,0.45,86.26,71.77,94.65,10.74,88.93
+TF-IDF + SVM,96.69,93.62,98.86,0.53,83.56,70.47,90.92,13.13,86.42

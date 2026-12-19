@@ -1,0 +1,17 @@
+{
+  "arabert": {
+    "hf": "aubmindlab/bert-base-arabertv02",
+    "revision": "016fb9d6768f522a59c6e0d2d5d5d43a4e1bff60",
+    "last_modified": "2024-03-26 14:39:39+00:00"
+  },
+  "marbert": {
+    "hf": "UBC-NLP/MARBERTv2",
+    "revision": "fe88db9db8ccdb0c4e1627495f405c44a5f89066",
+    "last_modified": "2022-03-30 21:52:31+00:00"
+  },
+  "aramodernbert": {
+    "hf": "NAMAA-Space/AraModernBert-Base-V1.0",
+    "revision": "5b76dac145f7d4b71844c685c0627df6fc5e6fd9",
+    "last_modified": "2026-03-30 17:26:09+00:00"
+  }
+}

@@ -1,0 +1,6 @@
+corpus,set,n,macro_f1,ci_low,ci_high,accuracy,n_matched,ft_in_majority_f1,ft_cross_majority_f1,svm_in_f1,svm_cross_f1,arabert_in_f1,arabert_cross_f1,marbert_in_f1,marbert_cross_f1,aramodernbert_in_f1,aramodernbert_cross_f1,llm_errors,cross_errors,llm_err_same_as_cross_pred_pct,cross_err_llm_agrees_with_cross_pct,cross_err_llm_agrees_with_label_pct
+ANAD,ANAD-other,600,88.58,86.01,91.04,88.67,,,,,,,,,,,,,,,,
+ANAD,AlArabiya-2021,600,87.15,84.51,89.67,87.33,,,,,,,,,,,,,,,,
+SANAD,Akhbarona,600,84.11,81.31,86.79,84.5,600.0,95.82,90.44,93.5,85.96,96.49,93.14,94.13,89.9,94.5,91.11,93.0,57.0,41.9,68.4,22.8
+SANAD,AlArabiya,600,92.74,90.57,94.8,92.83,600.0,97.98,95.81,96.99,91.27,98.15,97.0,97.49,97.0,97.8,96.33,43.0,25.0,39.5,68.0,24.0
+SANAD,AlKhaleej,600,95.84,94.17,97.21,95.83,600.0,99.5,88.41,98.5,84.42,99.5,91.44,99.5,88.15,99.33,86.94,25.0,71.0,40.0,14.1,78.9

@@ -1,0 +1,26 @@
+{
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+ "4bit": true,
+ "letters": [
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F"
+ ],
+ "categories": [
+  "Culture",
+  "Finance",
+  "Medical",
+  "Politics",
+  "Sports",
+  "Tech"
+ ],
+ "per_cat": 100,
+ "seed": 2028,
+ "chars": 1500,
+ "system": "You are an expert editor who assigns Arabic news articles to newspaper sections.",
+ "prompt_example": "Article (Arabic, possibly truncated):\n\"\"\"\n<ARTICLE>\n\"\"\"\n\nWhich ONE newspaper section fits this article best?\nA) Culture: arts, literature, cinema, music, heritage, cultural events, religion-as-culture\nB) Finance: economy, markets, companies, banking, trade, oil prices, budgets\nC) Medical: health, diseases, hospitals, medicine, nutrition, health policy\nD) Politics: government, elections, diplomacy, conflict, security, law\nE) Sports: competitions, clubs, athletes, sports administration\nF) Tech: technology, internet, telecoms, devices, science and space\n\nAnswer with the letter only."
+}

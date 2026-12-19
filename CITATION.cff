@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these manifests, please cite the article and this archive."
+title: "arabic-news-cross-portal: code and data manifests for a cross-portal evaluation of Arabic news classifiers"
+type: software
+license: MIT
+repository-code: "https://github.com/maabaid-create/arabic-news-cross-portal"
+authors:
+  - family-names: Aabaid
+    given-names: Mohamed
+    affiliation: "Abdelmalek Essaadi University"
+  - family-names: Akarid
+    given-names: Abderrahim
+    affiliation: "Abdelmalek Essaadi University"
+  - family-names: Kadar
+    given-names: Ahmed
+    affiliation: "Abdelmalek Essaadi University"
+  - family-names: El Adib
+    given-names: Samir
+    affiliation: "Abdelmalek Essaadi University"
+  - family-names: El Hichami
+    given-names: Outman
+    affiliation: "Abdelmalek Essaadi University"
+  - family-names: Souri
+    given-names: Adnan
+    affiliation: "Abdelmalek Essaadi University"
+keywords:
+  - Arabic text classification
+  - cross-source evaluation
+  - domain shift
+  - SANAD
+  - ANAD

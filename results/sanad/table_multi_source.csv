@@ -1,0 +1,16 @@
+model,sources,target,n_runs,multi_mean,multi_sd,single_best,single_mean,gain_vs_best_single,gain_vs_mean_single
+arabert,AlArabiya+Akhbarona,AlKhaleej,2,83.0,1.4,90.04,87.11,-7.03,-4.11
+arabert,AlKhaleej+Akhbarona,AlArabiya,2,96.24,0.08,92.86,87.79,3.38,8.45
+arabert,AlKhaleej+AlArabiya,Akhbarona,2,87.28,0.71,92.4,81.0,-5.11,6.28
+marbert,AlArabiya+Akhbarona,AlKhaleej,2,84.25,5.41,88.87,87.69,-4.62,-3.43
+marbert,AlKhaleej+Akhbarona,AlArabiya,2,94.87,0.08,95.97,91.19,-1.1,3.68
+marbert,AlKhaleej+AlArabiya,Akhbarona,2,88.34,0.96,91.33,82.16,-2.99,6.18
+svm,AlArabiya+Akhbarona,AlKhaleej,1,83.91,,85.96,85.41,-2.05,-1.5
+svm_arabert@256,AlArabiya+Akhbarona,AlKhaleej,1,83.38,,84.69,84.64,-1.31,-1.26
+svm_marbert@256,AlArabiya+Akhbarona,AlKhaleej,1,83.28,,84.78,84.66,-1.5,-1.38
+svm,AlKhaleej+Akhbarona,AlArabiya,1,93.97,,91.48,87.02,2.49,6.94
+svm_arabert@256,AlKhaleej+Akhbarona,AlArabiya,1,93.72,,91.62,86.96,2.1,6.77
+svm_marbert@256,AlKhaleej+Akhbarona,AlArabiya,1,93.77,,91.65,86.99,2.11,6.77
+svm,AlKhaleej+AlArabiya,Akhbarona,1,87.18,,87.12,79.87,0.07,7.31
+svm_arabert@256,AlKhaleej+AlArabiya,Akhbarona,1,86.72,,86.5,79.51,0.22,7.21
+svm_marbert@256,AlKhaleej+AlArabiya,Akhbarona,1,86.78,,86.46,79.41,0.32,7.37
