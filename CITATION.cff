@@ -3,26 +3,33 @@ message: "If you use this code or these manifests, please cite the article and t
 title: "arabic-news-cross-portal: code and data manifests for a cross-portal evaluation of Arabic news classifiers"
 type: software
 license: MIT
+doi: "10.5281/zenodo.25415592"
 repository-code: "https://github.com/maabaid-create/arabic-news-cross-portal"
 authors:
   - family-names: Aabaid
     given-names: Mohamed
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0009-0009-2074-350X"
   - family-names: Akarid
     given-names: Abderrahim
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0009-0004-7416-1162"
   - family-names: Kadar
     given-names: Ahmed
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0009-0008-7717-7484"
   - family-names: El Adib
     given-names: Samir
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0000-0003-2874-4979"
   - family-names: El Hichami
     given-names: Outman
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0000-0002-6822-2238"
   - family-names: Souri
     given-names: Adnan
     affiliation: "Abdelmalek Essaadi University"
+    orcid: "https://orcid.org/0000-0002-6888-7563"
 keywords:
   - Arabic text classification
   - cross-source evaluation

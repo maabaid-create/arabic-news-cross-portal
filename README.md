@@ -1,9 +1,9 @@
-Same Topic, Different Newsroom: cross-portal evaluation of Arabic news classifiers
+# Same Topic, Different Newsroom: cross-portal evaluation of Arabic news classifiers
 
 This repository contains the code, data manifests and results for the article
 
 > M. Aabaid, A. Akarid, A. Kadar, S. El Adib, O. El Hichami and A. Souri. *Same Topic, Different Newsroom:
-> Cross-Portal Robustness of TF-IDF, AraBERT, MARBERTv2 and AraModernBERT for Arabic News Classification.*
+> Cross-Portal Transfer of TF-IDF, AraBERT, MARBERTv2 and AraModernBERT for Arabic News Classification.*
 > Manuscript submitted for publication, 2026.
 
 The study trains a TF-IDF + linear SVM and three Arabic encoders (AraBERT v0.2, MARBERTv2, AraModernBERT) on one
@@ -89,4 +89,4 @@ their own licences and are not redistributed.
 
 ## Citation
 
-Please cite the article above and the archived version of this repository: Zenodo, doi:[Zenodo DOI].
+Please cite the article above and the archived version of this repository: Zenodo, doi:[10.5281/zenodo.25415592](https://doi.org/10.5281/zenodo.25415592).
